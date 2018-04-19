@@ -10,4 +10,4 @@ Bitextor is a tool for automatically harvesting bitexts from multilingual websit
 8. A set of aligned documents is obtained from the aligned documents using Hunalign: see modules [bitextor-align-segments](bitextor-align-segments) and [bitextor-cleantextalign](bitextor-cleantextalign);
 9. The aligned segments are formatted into TMX standard format: see module [bitextor-buildTMX](bitextor-buildTMX) (optional step).
 
-It is worth noting that Each of these steps can be run separately.
+It is worth noting that each of these steps can be run separately.
