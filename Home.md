@@ -20,7 +20,7 @@ Bitextor is a project of the Department of Software and Computing Systems (Unive
 
 ### Downloads
 
-Bitextor can be downloaded from the [Bitextor SourceForge web page](https://sourceforge.net/projects/bitextor/). The code is available under [General Public License v3](http://www.gnu.org/copyleft/gpl.html) at the [SVN server of the project](https://sourceforge.net/p/bitextor/code/HEAD/tree/).
+Bitextor can be downloaded from the [Bitextor Github web page](https://github.com/bitextor/bitextor). The code is available under [General Public License v3](http://www.gnu.org/copyleft/gpl.html) at the [GIT server of the project](https://github.com/bitextor/bitextor.git).
 
 
 ### Requirements
@@ -39,11 +39,16 @@ Some external Python libraries should also be installed before starting the inst
 * **python-magic**: Python interface for the magic library, used to detect files' format (install from apt or source code in https://github.com/threatstack/libmagic/tree/master/python, not from pip: it has a different interface).
 *  **iso-639**: Python package to convert between language names and ISO-639 codes
 
+Also, Bitextor modules have alternative implementations from other pipelines, which have these dependencies:
+* **bs4**: BeautifulSoup4 is a Python package for HTML/XML processing and cleaning
+* **html2txt**: text extractor from HTML, created by Aaron Swartz
+* **cld2**: Chromium language detector, by Google. Install through pip package `cld2-cffi`
+
 The easiest way to install these python libraries is using the Python tool [pip](https://pypi.python.org/pypi/pip). For installing the three libraries at the same time, you can simply run:
 
 ~~~~~~
  user@pc:~$ sudo apt install automake gawk openjdk-8-jdk python-pip python-magic
- user@pc:~$ sudo pip install python-Levenshtein keras tensorflow h5py langid nltk regex
+ user@pc:~$ sudo pip install langid python-Levenshtein regex nltk numpy h5py keras tensorflow iso-639 bs4 html2txt cld2-cffi
 ~~~~~~
 
 For system libraries and tools we used apt because we are in a Debian-like environment. In case you have another package manager, just run the equivalent installation with it, but we cannot ensure that the versions and interfaces match the Debian ones, or even exist. In case of any problem, just search how to install automatke, gawk, Java JDK (Oracle or OpenJDK), pip (with get_pip.py) and libmagic with Python interface (https://github.com/threatstack/libmagic/tree/master/) in your distribution or from source code.
@@ -54,7 +59,7 @@ In addition to these Python libraries, the tool [Apertium](http://www.apertium.o
 
 ### Installing Bitextor
 
-To install bitextor you will first need to run the script 'configure', which will identify the location of the external tools used. Then the code will be compiled and installed by means of the command 'make':
+To install bitextor from a released and packaged code, you will first need to run the script 'configure', which will identify the location of the external tools used. Then the code will be compiled and installed by means of the command 'make':
 
 ~~~~~~
  user@pc:~$ ./configure
@@ -62,10 +67,10 @@ To install bitextor you will first need to run the script 'configure', which wil
  user@pc:~$ sudo make install
 ~~~~~~
 
-This works if you have downloaded one of the latest releases from the [Files](https://sourceforge.net/projects/bitextor/files/) section of the project web. If you have checked out the latest revision from the SourceForge Subversion server through
+Although, if you have checked out the latest revision from the Github git server through (use the `--recurse-submodules` option to download all dependencies that are not installable through `apt` or `pip`)
 
 ~~~~~~
-user@pc:~$ svn checkout http://svn.code.sf.net/p/bitextor/code/trunk bitextor-code
+user@pc:~$ git clone --recurse-submodules https://github.com/bitextor/bitextor.git
 ~~~~~~
 
 you should type instead
