@@ -2,7 +2,7 @@
 
 ### What is Bitextor?
 
-Bitextor is a free/open-source tool for automatically harvesting bitexts from the Internet, which is currently in its **5.0 version**. It is a highly modular tool, consisting of a collection of scripts that works by downloading an entire website (applying a filter to download only those files written in HTML) and comparing every pair of files. It uses a bilingual lexicon for preliminarily detecting candidate pairs of documents. Then, a filter based on several features of the documents downloaded is applied for producing the collection of aligned documents. Finally, the documents are aligned at the level of segments.
+Bitextor is a free/open-source tool for automatically harvesting bitexts from the Internet, which is currently in its development for **6.0 version**. It is a highly modular tool, consisting of a collection of scripts that works by downloading an entire website (applying a filter to download only those files written in HTML) and comparing every pair of files. It uses a bilingual lexicon for preliminary detecting candidate pairs of documents. Then, a filter based on several features of the documents downloaded is applied for producing the collection of aligned documents. Finally, the documents are aligned at the level of segments.
 
 The objective of this application is to provide a simple way to obtain bilingual corpora in a semi-supervised way to train machine translation systems or to obtain translation memories to support computer-aided translation.
 
@@ -25,7 +25,7 @@ Bitextor can be downloaded from the [Bitextor Github web page](https://github.co
 
 ### Requirements
 
-Autotools are necessary for building and installing the project. Tools javac and jar are needed for building Java dependences, and the virtual machine of Java is needed for running them. In addition, a c++ compiler is requeired for compiling. Most of the scripts in bitextor are written in Python. Because of this, it is necessary to also install Python 2. All these tools are available in most Unix-based operative systems repositories.
+Autotools are necessary for building and installing the project. Tools javac and jar are needed for building Java dependencies, and the virtual machine of Java is needed for running them. In addition, a c++ compiler is required for compiling. Most of the scripts in bitextor are written in Python. Because of this, it is necessary to also install Python 2. All these tools are available in most Unix-based operative systems repositories.
 
 Some external Python libraries should also be installed before starting the installation of bitextor:
 
@@ -55,7 +55,7 @@ For system libraries and tools we used apt because we are in a Debian-like envir
 
 Most of these pip packages are also available in the repositories of many Unix-based systems.
 
-In addition to these Python libraries, the tool [Apertium](http://www.apertium.org/) may be necessary if you plan to use lemmatisation with bitextor crawl websites containing texts in highly inflective languages. If you do not need this functionaly, just use the option *--without-apertium* when running the configuration script.
+In addition to these Python libraries, the tool [Apertium](http://www.apertium.org/) may be necessary if you plan to use lemmatisation with bitextor crawl websites containing texts in highly inflective languages. If you do not need this functionally, just use the option *--without-apertium* when running the configuration script.
 
 ### Installing Bitextor
 
@@ -96,7 +96,7 @@ Some more tools are included in the bitextor package and will be installed toget
 * **hunalign**: a software for sentence alignment (<http://mokk.bme.hu/resources/hunalign/>)
 * **mgiza**: machine translation package, here used for building probabilistic bilingual dictionaries (<https://github.com/moses-smt/mgiza>)
 * **clustercat**: Fast Word Clustering program, parallelised alternative to mkcls (<https://github.com/jonsafari/clustercat>)
-* **apache tika**: a tool for HTML files normalisation (<http://tika.apache.org/>)
+* **apache tika**: a tool for HTML files normalization (<http://tika.apache.org/>)
 * **boilerpipe**: a tool for cleaning HTML files to remove useless information such as menus, banners, etc. (<https://code.google.com/p/boilerpipe/>)
 
 
@@ -110,7 +110,7 @@ There are three ways to call bitextor. Two of them include the first step (downl
   bitextor [OPTIONS] -v LEXICON -U FILE LANG1 LANG2
 ~~~~~~
 
-In the first case, bitextor downloads the URL specified. In the second case, the file specified with the option -U should be a tab-sepparated file containing, in each line, a URL to be crawled and its destination ETT file. In all cases, it is mandatory to specify the lexicon to be used and the target languages to be crawled. One more way to run bitextor is available, using option *-e* to specify an ETT file containing a previoiusly crawled website (this step starts in the second step described in the previous section): 
+In the first case, bitextor downloads the URL specified. In the second case, the file specified with the option -U should be a tab-sepparated file containing, in each line, a URL to be crawled and its destination ETT file. In all cases, it is mandatory to specify the lexicon to be used and the target languages to be crawled. One more way to run bitextor is available, using option *-e* to specify an ETT file containing a previously crawled website (this step starts in the second step described in the previous section): 
 
 ~~~~~~
   bitextor [OPTIONS] -v LEXICON -e ETT LANG1 LANG2
@@ -134,15 +134,15 @@ Several options can be set using the command line options:
 * **-a**        if this option is enabled, bitextor will print aligned documents instead of aligned segments; the output is tab-separatted, with the paths to the two aligned files and a general score provided by hunalign to the document en each line.
 * **-M**      morphological analyser in the Apertium platform for source language that will allow to apply word matching directly on lemmas; this is an important tool for aglutinant languages in order to obtain a good coverage with the bilingual lexicon approach.
 * **-N**      morphological analyser in the Apertium platform for target language that will allow to apply word matching directly on lemmas; this is an important tool for aglutinant languages in order to obtain a good coverage with the bilingual lexicon approach.
-* **-O** ***FILE***      if this option is enabled, the otput of bitextor will be redirected to file FILE, if not it is redirected to the standard output.
+* **-O** ***FILE***      if this option is enabled, the output of bitextor will be redirected to file FILE, if not it is redirected to the standard output.
 * **-d** ***THRESHOLD***     threshold for the parallel-document confidence score. This threshold can take real values in [0,1], being 0 equivalent to not setting any threshold and 1 the highest threshold possible.
-* **-s** ***SIZE***     size limit for the crawling process; if this option is set, the crawling process will stop after the amount of data specified has been crawled. This option must be an amount of Kylobytes (K), Megabytes (M) or Gigabytes (G) for example: '50M' for 50 Megabytes.
+* **-s** ***SIZE***     size limit for the crawling process; if this option is set, the crawling process will stop after the amount of data specified has been crawled. This option must be an amount of Kilobytes (K), Megabytes (M) or Gigabytes (G) for example: '50M' for 50 Megabytes.
 * **-t** ***TIME***     time limit for the crawling process; if this option is set, the crawling process will stop after the amount of time specified. This option must be an amount of time and a time unit (h for hours, m for minutes and s for seconds), for example: '35m' for 35 minutes.
 
 More options using **-h** command.
 
 
-It is worth noting that a bilingual lexicon relating the languages of the parallel corpus that will be built is required. Some dictionaries are provided already, but customised dictionaries can easily be built from parallel corpora as explained in the next section.
+It is worth noting that a bilingual lexicon relating the languages of the parallel corpus that will be built is required. Some dictionaries are provided already, but customized dictionaries can easily be built from parallel corpora as explained in the next section.
 
 
 
