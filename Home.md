@@ -43,11 +43,12 @@ Also, Bitextor modules have alternative implementations from other pipelines, wh
 * **bs4**: BeautifulSoup4 is a Python package for HTML/XML processing and cleaning
 * **html2txt**: text extractor from HTML, created by Aaron Swartz
 * **cld2**: Chromium language detector, by Google. Install through pip package `cld2-cffi`
+* **httrack**: HTTrack is a free and easy-to-use offline browser utility
 
 The easiest way to install these python libraries is using the Python tool [pip](https://pypi.python.org/pypi/pip). For installing the three libraries at the same time, you can simply run:
 
 ~~~~~~
- user@pc:~$ sudo apt install automake gawk openjdk-8-jdk python-pip python-magic
+ user@pc:~$ sudo apt install automake gawk openjdk-8-jdk python-pip python-magic httrack
  user@pc:~$ sudo pip install langid python-Levenshtein regex nltk numpy h5py keras tensorflow iso-639 bs4 html2txt cld2-cffi
 ~~~~~~
 
