@@ -1,8 +1,8 @@
-Bitextor suports two different tools for sentence-aligned parallel corpus filtering: bicleaner and zipporah, that can be enabled by adding options --bicleaner <CONFIG_FILE> or --zipporah <MODEL>, resepctively.
+Bitextor suports two different tools for sentence-aligned parallel corpus filtering: bicleaner and zipporah, that can be enabled by adding options `--bicleaner <CONFIG_FILE>` or `--zipporah <MODEL>`, resepctively.
 
-Option --bicleaner expects the path to the YAML configuration file of the bicleaner model trained for the specific languages (see [bicleaner documentation](https://github.com/bitextor/bicleaner/blob/master/README.md)). Bicleaner provides a comperhensive that describes how to train models for new language pairs.
+Option `--bicleaner` expects the path to the YAML configuration file of the bicleaner model trained for the specific languages (see [bicleaner documentation](https://github.com/bitextor/bicleaner/blob/master/README.md)). Bicleaner provides a comperhensive that describes how to train models for new language pairs.
 
-Option --zipporah expects the path to a directory containing all the files required to run zipporah. For languages LANG1 and LANG2, these files are:
+Option `--zipporah` expects the path to a directory containing all the files required to run zipporah. For languages LANG1 and LANG2, these files are:
 * `dict.LANG1-LANG2` and `dict.LANG2-LANG1`
 * `lm.LANG1` and `lm.LANG2`
 * `truecase-model.LANG1` and `truecase-model.LANG2`
