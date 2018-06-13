@@ -18,7 +18,7 @@ letter	carta
 ...	...
 ~~~~~~
 
-Some dictionaries are available in <https://sourceforge.net/projects/bitextor/files/bitextor/bitextor-4.0/dictionaries/>. However, customised dictionaries can be automatically built from parallel corpora. This package includes the script [bitextor-builddics](bitextor-builddics) to ease the creation of these dictionaries. The script uses the tool [MGIZA](https://github.com/moses-smt/mgiza) and [clustercat](https://github.com/jonsafari/clustercat) to build probabilistic dictionaries, which are filtered to keep only those pairs of words fitting the following two criteria:
+Some dictionaries are available in <https://github.com/bitextor/bitextor-data>. However, customised dictionaries can be automatically built from parallel corpora. This package includes the script [bitextor-builddics](bitextor-builddics) to ease the creation of these dictionaries. The script uses the tool [MGIZA](https://github.com/moses-smt/mgiza) and [clustercat](https://github.com/jonsafari/clustercat) to build probabilistic dictionaries, which are filtered to keep only those pairs of words fitting the following two criteria:
 - both words must occurr at leat  10 times in the corpus; and
 - the harmoinc mean of translating the word from lang1 to lang2 and from lang2 to lang1 must be equal or higher than 0.2.
 
