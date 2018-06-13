@@ -1,7 +1,7 @@
 Bitextor is implemented as a Unix pipeline, which means that every module outputs a text output that is taken by the next module from the standard input. This makes Bitextor modular and easy to parallelize, as all the modules will be running at the same time. This page describes the most relevant formats produced by some of the modules of the tool.
 
 ## ETT
-Encoded and Typed Text files (ETT) are files designed by Bitextor team to exchange text files as HTML or XML in a compact way. Files must follow these guidelines and format:
+Encoded and Typed Text files (ETT) are tab separated files designed by Bitextor team to exchange text files as HTML or XML in a compact way. Files must follow these guidelines and format:
 
 `original_encoding	mimetype	url	content(base_64)`
 
@@ -9,7 +9,7 @@ Encoded and Typed Text files (ETT) are files designed by Bitextor team to exchan
 * The decoded `content(base_64)` must be in UTF-8
 
 ## LETT
-Language-detected, Encoded and Typed Text files (LETT) are a more complete format than ETT that include a first column with document level language detection:
+Language-detected, Encoded and Typed Text files (LETT) have more infomation than ETT including a first column with document level language detection:
 
 `language-ISO-639-1	original_encoding	mimetype	url	content(base_64)`
 
