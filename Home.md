@@ -9,10 +9,9 @@ The objective of this application is to provide a simple way to obtain bilingual
 
 ### Who develops Bitextor?
 
-Bitextor is a project of the Department of Software and Computing Systems (University of Alacant) and the company [Prompsit Language Engeneering](http://www.prompsit.com/). The initial version (1.0) was developed by Enrique Sánchez Villamil. The tool has been re-implemented and redesigned along the time, and the current version (5.0) has been developed and is maintained by:
+Bitextor is a project of the Department of Software and Computing Systems (University of Alacant) and the company [Prompsit Language Engeneering](http://www.prompsit.com/). The initial version (1.0) was developed by Enrique Sánchez Villamil. The tool has been re-implemented and redesigned along the time, and the current version has been developed and is maintained by:
 
 * Leopoldo Pla Sempere <lpla@dlsi.ua.es>,
-* Jorge Ferrández Tordera <jferrandez@prompsit.com>,
 * Sergio Ortiz Rojas <sergio@prompsit.com>,
 * Miquel Esplà Gomis <mespla@dlsi.ua.es>, and
 * Mikel L. Forcada <mlf@dlsi.ua.es>.
@@ -22,59 +21,21 @@ Bitextor is a project of the Department of Software and Computing Systems (Unive
 
 Bitextor can be downloaded from the [Bitextor Github web page](https://github.com/bitextor/bitextor). The code is available under [General Public License v3](http://www.gnu.org/copyleft/gpl.html) at the [GIT server of the project](https://github.com/bitextor/bitextor.git).
 
-
 ### Requirements
 
-Autotools are necessary for building and installing the project. Tools javac and jar are needed for building Java dependencies, and the virtual machine of Java is needed for running them. In addition, a c++ compiler is required for compiling. Most of the scripts in bitextor are written in Python. Because of this, it is necessary to also install Python 2. All these tools are available in most Unix-based operative systems repositories.
-
-Some external Python libraries should also be installed before starting the installation of bitextor:
-
-* **python-Levenshtein**: Python library for computing the Levenshtein edit-distance.
-* **langid**: Python library for plain text language detection.
-* **regex**: Python package for regular expressions in Python.
-* **NLTK**: Python package with natural language processing utilities.
-* **numpy**: Python package for scientific computing with Python.
-* **keras and tensorflow**: Python package for implementing neural networks for deep learning.
-* **h5py**: Pythonic interface to the HDF5 binary data format.
-* **python-magic**: Python interface for the magic library, used to detect files' format (install from apt or source code in https://github.com/threatstack/libmagic/tree/master/python, not from pip: it has a different interface).
-*  **iso-639**: Python package to convert between language names and ISO-639 codes
-
-Also, Bitextor modules have alternative implementations from other pipelines, which have these dependencies:
-* **bs4**: BeautifulSoup4 is a Python package for HTML/XML processing and cleaning
-* **html2txt**: text extractor from HTML, created by Aaron Swartz
-* **cld2**: Chromium language detector, by Google. Install through pip package `cld2-cffi`
-* **httrack**: HTTrack is a free and easy-to-use offline browser utility
-
-The easiest way to install these python libraries is using the Python tool [pip](https://pypi.python.org/pypi/pip). For installing the three libraries at the same time, you can simply run:
+Basically, just run these commands in a Ubuntu/Debian environment to install Bitextor default modules dependences:
 
 ~~~~~~
- user@pc:~$ sudo apt install automake gawk openjdk-8-jdk python-pip python-magic httrack
- user@pc:~$ sudo pip install langid python-Levenshtein regex nltk numpy h5py keras tensorflow iso-639 bs4 html2txt cld2-cffi
+git submodule update --init --recursive
+sudo apt install cmake g++ automake pkg-config openjdk-8-jdk python python-pip python-magic libboost-all-dev
+sudo pip install python-Levenshtein tensorflow keras iso-639 langid nltk regex h5py
 ~~~~~~
 
-For system libraries and tools we used apt because we are in a Debian-like environment. In case you have another package manager, just run the equivalent installation with it, but we cannot ensure that the versions and interfaces match the Debian ones, or even exist. In case of any problem, just search how to install automatke, gawk, Java JDK (Oracle or OpenJDK), pip (with get_pip.py) and libmagic with Python interface (https://github.com/threatstack/libmagic/tree/master/) in your distribution or from source code.
-
-Most of these pip packages are also available in the repositories of many Unix-based systems.
-
-In addition to these Python libraries, the tool [Apertium](http://www.apertium.org/) may be necessary if you plan to use lemmatisation with bitextor crawl websites containing texts in highly inflective languages. If you do not need this functionally, just use the option *--without-apertium* when running the configuration script.
+[More information about dependences](https://github.com/bitextor/bitextor#dependences)
 
 ### Installing Bitextor
 
-To install bitextor from a released and packaged code, you will first need to run the script 'configure', which will identify the location of the external tools used. Then the code will be compiled and installed by means of the command 'make':
-
-~~~~~~
- user@pc:~$ ./configure
- user@pc:~$ make
- user@pc:~$ sudo make install
-~~~~~~
-
-Although, if you have checked out the latest revision from the Github git server through (use the `--recurse-submodules` option to download all dependencies that are not installable through `apt` or `pip`)
-
-~~~~~~
-user@pc:~$ git clone --recurse-submodules https://github.com/bitextor/bitextor.git
-~~~~~~
-
-you should type instead
+To install bitextor from a released and packaged code, you will first need to run the script `autogen.sh`, which will identify the location of the external tools used. Then the code will be compiled and installed by means of the command 'make':
 
 ~~~~~~
  user@pc:~$ ./autogen.sh
@@ -82,29 +43,21 @@ you should type instead
  user@pc:~$ sudo make install
 ~~~~~~
 
-In case you do not have sudoer privileges, it is possible to install the tool locally by specifying a different installation directory when running the script 'configure':
+
+In case you do not have sudoer privileges, it is possible to install the tool locally by specifying a different installation directory when running the script `autogen.sh`:
 
 ~~~~~~
- user@pc:~$ ./configure --prefix=LOCALDIR
+ user@pc:~$ ./autogen.sh --prefix=LOCALDIR
  user@pc:~$ make
  user@pc:~$ make install
 ~~~~~~
 
 where LOCALDIR can be any directory where you have writing permission, such as ~/local.
 
-Some more tools are included in the bitextor package and will be installed together with bitextor:
-
-* **hunalign**: a software for sentence alignment (<http://mokk.bme.hu/resources/hunalign/>)
-* **mgiza**: machine translation package, here used for building probabilistic bilingual dictionaries (<https://github.com/moses-smt/mgiza>)
-* **clustercat**: Fast Word Clustering program, parallelised alternative to mkcls (<https://github.com/jonsafari/clustercat>)
-* **apache tika**: a tool for HTML files normalization (<http://tika.apache.org/>)
-* **boilerpipe**: a tool for cleaning HTML files to remove useless information such as menus, banners, etc. (<https://code.google.com/p/boilerpipe/>)
-
-
 
 ### Running Bitextor
 
-There are three ways to call bitextor. Two of them include the first step (downloading the websites) and are:
+There are three ways to call `bitextor`. Two of them include the first step (downloading the websites) and are:
 
 ~~~~~~
   bitextor [OPTIONS] -v LEXICON -u  URL LANG1 LANG2
@@ -140,7 +93,7 @@ Several options can be set using the command line options:
 * **-s** ***SIZE***     size limit for the crawling process; if this option is set, the crawling process will stop after the amount of data specified has been crawled. This option must be an amount of Kilobytes (K), Megabytes (M) or Gigabytes (G) for example: '50M' for 50 Megabytes.
 * **-t** ***TIME***     time limit for the crawling process; if this option is set, the crawling process will stop after the amount of time specified. This option must be an amount of time and a time unit (h for hours, m for minutes and s for seconds), for example: '35m' for 35 minutes.
 
-More options using **-h** command.
+More options explained by using **-h** command.
 
 
 It is worth noting that a bilingual lexicon relating the languages of the parallel corpus that will be built is required. Some dictionaries are provided already, but customized dictionaries can easily be built from parallel corpora as explained in the next section.
