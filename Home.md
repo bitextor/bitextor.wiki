@@ -103,4 +103,4 @@ Some dictionaries are provided in [bitextor-data](https://github.com/bitextor/bi
 
 
 
-### [Sample of a bitext](https://github.com/bitextor/bitextor/wiki/Sample-of-a-bitext)
+More advanced explanations of commands in [README.md](https://github.com/bitextor/bitextor/blob/master/README.md). Also, here we have a [sample of a running bitext](https://github.com/bitextor/bitextor/wiki/Sample-of-a-bitext) to check the installation.
