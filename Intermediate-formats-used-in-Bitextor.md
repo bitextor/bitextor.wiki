@@ -38,4 +38,4 @@ The DOCALG files are the result of aligning a collection of documents from a web
 `url1	url2	clean_text1_in_base64	clean_text2_in_base64`
 
 * *url1* and *url2*: URL from where the pair of files aligned was obtained.
-* *clean_text1_in_base64* and *clean_text2_in_base64*: the content of the two aligned files, converted to UTF-8 and encoded in [base66](https://en.wikipedia.org/wiki/Base64).
+* *clean_text1_in_base64* and *clean_text2_in_base64*: the content of the two aligned files, converted to UTF-8 and encoded in [base64](https://en.wikipedia.org/wiki/Base64).
