@@ -93,10 +93,13 @@ Several entry and exit points, alternative modules and debug or log options can 
 * **-s** ***SIZE***     size limit for the crawling process; if this option is set, the crawling process will stop after the amount of data specified has been crawled. This option must be an amount of Kilobytes (K), Megabytes (M) or Gigabytes (G) for example: '50M' for 50 Megabytes.
 * **-t** ***TIME***     time limit for the crawling process; if this option is set, the crawling process will stop after the amount of time specified. This option must be an amount of time and a time unit (h for hours, m for minutes and s for seconds), for example: '35m' for 35 minutes.
 
-More available by using **-h** command.
+More available by using **-h** command. Options can be provided either when calling bitextor or by definning them in a configuration file as in the following example:
+```
+bitextor --config-file CONFIGFILE -u URL LANG1 LANG2
+```
+A sample configuration file (`baseline.conf`) can be found in this repository. This sample configuration file assumes that the path to the bilingual lexicons is `~/bitextor-dictionaries`.
 
-
-It is worth noting that a bilingual lexicon relating the languages of the parallel corpus that will be built is required. Some dictionaries are provided already, but customized dictionaries can easily be built from parallel corpora as explained in the next section.
+Some dictionaries are provided in [bitextor-data](https://github.com/bitextor/bitextor-data) repository, but customized dictionaries can easily be built from parallel corpora as explained in the next section. It is also possible to use other lexicons already available, such as those in [OPUS](http://opus.nlpl.eu/), as long as their format is compatible with the one defined [here](https://github.com/bitextor/bitextor/wiki/Build-bilingual-lexicons-from-parallel-corpora).
 
 
 
