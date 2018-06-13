@@ -30,7 +30,7 @@ This *structure_representation* is a string that acts as a simplified representa
   <p>Bitextor is a tool for automatically harvesting bitexts from multilingual websites. It is free/open-source software distributed under GLP v3 license.</p>
 </body>
 ```
-the resulting representation is `ab_cd__ef`, where `a`, `b`, `c`, `d`, `e`, and `f` correspond to labels `<body>`, `<h1>`, `</h1>`, `<p>`, `</p>`, and `</body>`. The text in the heading (`h1`) has character-length 18, which corresponds to a single '_' character (`log(18)=1,255`) and the one in the paragraph (`p`) has length 15, which corresponds to two '__' characters.
+the resulting representation is `ab_cd__ef`, where `a`, `b`, `c`, `d`, `e`, and `f` correspond to labels `<body>`, `<h1>`, `</h1>`, `<p>`, `</p>`, and `</body>`. The text in the heading (`h1`) has character-length 18, which corresponds to a single '_' character (`log(18)=1.255`) and the one in the paragraph (`p`) has length 150, which corresponds to two '__' characters (`log(18)=2.176`).
 
 ## DOCALG
 The DOCALG files are the result of aligning a collection of documents from a website. A tab-separated format is again used, where each line corresponds to a pair of aligned documents. Each line contains the following fields:
