@@ -8,7 +8,7 @@ Encoded and Typed Text files (ETT) is one of the most basic intermediate files u
 * *original_encoding*: the character encoding of the file before it was converted to UTF-8
 * *mimetype*: mime type of the file crawled
 * *url*: original URL from which the file was downloaded
-* `content(base_64)`: the content of the whole file crawled, converted to UTF-8 and encoded in [base66](https://en.wikipedia.org/wiki/Base64)
+* `content(base_64)`: the content of the whole file crawled, converted to UTF-8 and encoded in [base64](https://en.wikipedia.org/wiki/Base64)
 
 ## LETT
 Language-detected, Encoded and Typed Text files (LETT). This format is an extension of the ETT format mentioned above that adds an additional field at the beginning of each line with document level language detection:
