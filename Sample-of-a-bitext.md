@@ -146,5 +146,5 @@ A small [TMX](https://en.wikipedia.org/wiki/Translation_Memory_eXchange) transla
 ```
 If you want to store the translation memory in a file, use the option **-O**.
 
-
+If something went wrong, like an empty output, the option **-L PATH** will create a folder with logs of all intermediate steps of Bitextor. That will help debugging the problem. Also, the option **-I PATH** creates a folder with the [intermediate files](https://github.com/bitextor/bitextor/wiki/Intermediate-formats-used-in-Bitextor) of the whole pipeline.
 
