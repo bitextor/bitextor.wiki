@@ -9,7 +9,7 @@ The objective of this application is to provide a simple way to obtain bilingual
 
 ### Who develops Bitextor?
 
-Bitextor is a project of the Department of Software and Computing Systems (University of Alacant) and the company [Prompsit Language Engeneering](http://www.prompsit.com/). The initial version (1.0) was developed by Enrique Sánchez Villamil. The tool has been re-implemented and redesigned along the time, and the current version has been developed and is maintained by:
+Bitextor is a project of the Department of Software and Computing Systems (University of Alacant) and the company [Prompsit Language Engeneering](http://www.prompsit.com/). The initial version (1.0,  2006-05-02) was developed by Enrique Sánchez Villamil. The tool has been re-implemented and redesigned along the time, and the current version has been developed and is maintained by:
 
 * Leopoldo Pla Sempere <lpla@dlsi.ua.es>,
 * Sergio Ortiz Rojas <sergio@prompsit.com>,
@@ -20,6 +20,8 @@ Bitextor is a project of the Department of Software and Computing Systems (Unive
 ### Downloads
 
 Bitextor can be downloaded from the [Bitextor Github web page](https://github.com/bitextor/bitextor). The code is available under [General Public License v3](http://www.gnu.org/copyleft/gpl.html) at the [GIT server of the project](https://github.com/bitextor/bitextor.git).
+
+Pre 6.0 releases are still located at https://sourceforge.net/projects/bitextor/files/
 
 ### Requirements
 
