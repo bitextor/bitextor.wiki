@@ -31,6 +31,8 @@ Basically, just run these commands in a Ubuntu/Debian environment to install Bit
 git submodule update --init --recursive
 sudo apt install cmake g++ automake pkg-config openjdk-8-jdk python python-pip python-magic libboost-all-dev
 sudo pip install python-Levenshtein tensorflow keras iso-639 langid nltk regex h5py
+#If you are using Ubuntu 14.04 install tensorflow 1.4.1:
+sudo pip install tensorflow==1.4.1
 ~~~~~~
 
 [More information about dependences](https://github.com/bitextor/bitextor#dependences)
