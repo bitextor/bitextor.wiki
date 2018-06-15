@@ -22,25 +22,22 @@ Two different tools can be used to identify the language of the texts crawled by
 
 Last version of langid.py covers 97 languages:
 ```
-af, am, an, ar, as, az, be, bg, bn, br, bs, ca, cs, cy,
-da, de, dz, el, en, eo, es, et, eu, fa, fi, fo, fr, ga,
-gl, gu, he, hi, hr, ht, hu, hy, id, is, it, ja, jv, ka,
-kk, km, kn, ko, ku, ky, la, lb, lo, lt, lv, mg, mk, ml,
-mn, mr, ms, mt, nb, ne, nl, nn, no, oc, or, pa, pl, ps,
-pt, qu, ro, ru, rw, se, si, sk, sl, sq, sr, sv, sw, ta,
-te, th, tl, tr, ug, uk, ur, vi, vo, wa, xh, zh, zu
+af, am, an, ar, as, az, be, bg, bn, br, bs, ca, cs, cy, da, de, dz, el, en,
+eo, es, et, eu, fa, fi, fo, fr, ga, gl, gu, he, hi, hr, ht, hu, hy, id, is,
+it, ja, jv, ka, kk, km, kn, ko, ku, ky, la, lb, lo, lt, lv, mg, mk, ml, mn,
+mr, ms, mt, nb, ne, nl, nn, no, oc, or, pa, pl, ps, pt, qu, ro, ru, rw, se,
+si, sk, sl, sq, sr, sv, sw, ta, te, th, tl, tr, ug, uk, ur, vi, vo, wa, xh,
+zh, zu
 ```
 cld3 supports:
 ```
-eo, co, eu, ta, de, mt, ps, te, su, uz, zh-Latn, ne, nl,
-sw, sq, hmn, ja, no, mn, so, ko, kk, sl, ig, mr, th, zu,
-ml, hr, bs, lo, sd, cy, hy, uk, pt, lv, iw, cs, vi, jv,
-be, km, mk, tr, fy, am, zh, da, sv, fi, ht, af, la, id,
-fil, sm, ca, el, ka, sr, it, sk, ru, ru-Latn, bg, ny, fa,
-haw, gl, et, ms, gd, bg-Latn, ha, is, ur, mi, hi, bn,
-hi-Latn, fr, yi, hu, xh, my, tg, ro, ar, lb, el-Latn, st,
-ceb, kn, az, si, ky, mg, en, gu, es, pl, ja-Latn, ga, lt,
-sn, yo, pa, ku
+eo, co, eu, ta, de, mt, ps, te, su, uz, zh-Latn, ne, nl, sw, sq, hmn, ja, no,
+mn, so, ko, kk, sl, ig, mr, th, zu, ml, hr, bs, lo, sd, cy, hy, uk, pt, lv,
+iw, cs, vi, jv, be, km, mk, tr, fy, am, zh, da, sv, fi, ht, af, la, id, fil,
+sm, ca, el, ka, sr, it, sk, ru, ru-Latn, bg, ny, fa, haw, gl, et, ms, gd,
+bg-Latn, ha, is, ur, mi, hi, bn, hi-Latn, fr, yi, hu, xh, my, tg, ro, ar, lb,
+el-Latn, st, ceb, kn, az, si, ky, mg, en, gu, es, pl, ja-Latn, ga, lt, sn, yo,
+pa, ku
 ```
 If you are planning to work with a language that is not covered by these tools, you can either try to train a for langid.py: https://github.com/saffsd/langid.py#training-a-model
 
