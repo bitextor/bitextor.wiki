@@ -44,10 +44,10 @@ IDX documents are tab-separated files contain an index of words per language and
 ## RIDX
 RIDX documents are tab-separated files that contain, for each document in language *LANG1*, which are the most promising candidates to be parallel in *LANG2*. Each line in in a RIDX corresponds to a file in *LANG1* and contains the following fields:
 
-`doc_idx      doc_idx:score     [doc_idx:score     doc_idx:score     ...]`
+`doc_idx      doc_idx:score1[:score2:score3...]     [doc_idx:score[:score2:score3...]     doc_idx:score[:score2:score3...]     ...]`
 
 * *doc_idx*: index of the document where the word was found. *doc_idx* is the line number of the corresponding document in an LETT file.
-* *score*: score assigned to the parallel document candidate.
+* *score*: score assigned to the parallel document candidate. A given pair of documents can have several scores assigned to it.
 
 ## DOCALG
 The DOCALG files are the result of aligning a collection of documents from a website. A tab-separated format is again used, where each line corresponds to a pair of aligned documents. Each line contains the following fields:
