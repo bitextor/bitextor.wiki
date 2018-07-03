@@ -32,6 +32,23 @@ This *structure_representation* is a string that acts as a simplified representa
 ```
 the resulting representation is `ab_cd__ef`, where `a`, `b`, `c`, `d`, `e`, and `f` correspond to labels `<body>`, `<h1>`, `</h1>`, `<p>`, `</p>`, and `</body>`. The text in the heading (`h1`) has character-length 18, which corresponds to a single '_' character (`log(18)=1.255`) and the one in the paragraph (`p`) has length 150, which corresponds to two '__' characters (`log(18)=2.176`).
 
+## IDX
+IDX documents are tab-separated files contain an index of words per language and the IDs of the documents where they were found. Each line of an IDX file represents a word and consists of the following fields:
+
+`lang_code    word      doc_idx[,doc_idx,doc_idx,...]`
+
+* *lang_code*: two-character language code of the language.
+* *word*: indexed word
+* *doc_idx*: index of the document where the word was found. *doc_idx* is the line number of the corresponding document in an LETT file. As a way of reducing the size of the files, after the first *doc_idx*, any subsequent *doc_idx* is computed as the difference of the actual document index and the previous one. In order to implement this strategy it is necessary to first sort the list of document indexes.
+
+## RIDX
+RIDX documents are tab-separated files that contain, for each document in language *LANG1*, which are the most promising candidates to be parallel in *LANG2*. Each line in in a RIDX corresponds to a file in *LANG1* and contains the following fields:
+
+`doc_idx      doc_idx:score     [doc_idx:score     doc_idx:score     ...]`
+
+* *doc_idx*: index of the document where the word was found. *doc_idx* is the line number of the corresponding document in an LETT file.
+* *score*: score assigned to the parallel document candidate.
+
 ## DOCALG
 The DOCALG files are the result of aligning a collection of documents from a website. A tab-separated format is again used, where each line corresponds to a pair of aligned documents. Each line contains the following fields:
 
