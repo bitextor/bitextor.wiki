@@ -2,7 +2,7 @@ To create a parallel corpus, it is necessary to have a bilingual dictionary cont
 
 ~~~~~~
 LANGUAGE1_CODE	LANGUAGE2_CODE
-word1_in_language1	word1_in_language2
+word1_in_language1	 word1_in_language2
 word2_in_language1       word2_in_language2
 word3_in_language1       word3_in_language2
 ...	...
