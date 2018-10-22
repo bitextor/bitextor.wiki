@@ -2,7 +2,7 @@
 ## Bitextor quick guide
 ### What is Bitextor?
 
-Bitextor is a free/open-source tool for automatically harvesting bitexts from the Internet, which is currently in its development for **6.0 version**. It is a highly modular tool, consisting of a collection of scripts, that works by downloading an entire website (applying a filter to download only those files written in HTML/XML) and comparing every pair of files. It uses a bilingual lexicon for preliminary detecting candidate pairs of documents. Then, a filter based on several features of the documents downloaded is applied for producing the collection of aligned documents. Finally, the documents are aligned at the level of segments.
+Bitextor is a free/open-source tool for automatically harvesting bitexts from the Internet, which is currently in its development for **7.0 version**. It is a highly modular tool, consisting of a collection of scripts, that works by downloading an entire website (applying a filter to download only those files written in HTML/XML) and comparing every pair of files. It uses a bilingual lexicon for preliminary detecting candidate pairs of documents. Then, a filter based on several features of the documents downloaded is applied for producing the collection of aligned documents. Finally, the documents are aligned at the level of segments.
 
 The objective of this application is to provide a simple way to obtain bilingual corpora in a semi-supervised way to train machine translation systems or to obtain translation memories to support computer-aided translation.
 
@@ -30,11 +30,11 @@ Basically, just run these commands in a Ubuntu/Debian environment to install Bit
 ~~~~~~
 git submodule update --init --recursive
 sudo apt install cmake g++ automake pkg-config openjdk-8-jdk python python-pip python-magic libboost-all-dev maven
-sudo pip install python-Levenshtein tensorflow keras iso-639 langid nltk regex h5py
+sudo pip3 install python-Levenshtein tensorflow keras iso-639 langid nltk regex h5py
 #If you don't want to be bleeding edge with pip
-sudo pip install -r requirements.txt
+sudo pip3 install -r requirements.txt
 #If you are using Ubuntu 14.04 install tensorflow 1.4.1:
-sudo pip install tensorflow==1.4.1
+sudo pip3 install tensorflow==1.4.1
 ~~~~~~
 
 [More information about dependences](https://github.com/bitextor/bitextor#dependences)
