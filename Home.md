@@ -29,7 +29,7 @@ Basically, just run these commands in a Ubuntu/Debian environment to install Bit
 
 ~~~~~~
 git submodule update --init --recursive
-sudo apt install cmake g++ automake pkg-config openjdk-8-jdk python python-pip python-magic libboost-all-dev maven
+sudo apt install cmake g++ automake pkg-config openjdk-8-jdk python3 python3-pip python3-magic libboost-all-dev maven
 sudo pip3 install python-Levenshtein tensorflow keras iso-639 langid nltk regex h5py
 #If you don't want to be bleeding edge with pip
 sudo pip3 install -r requirements.txt
