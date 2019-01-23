@@ -2,7 +2,7 @@
 ## Bitextor quick guide
 ### What is Bitextor?
 
-Bitextor is a free/open-source tool for automatically harvesting bitexts from the Internet, which is currently in its development for **Bitextor 7 version**. This wiki is written for latest released version (**Bitextor 6.X**) It is a highly modular tool, consisting of a collection of scripts, that works by downloading an entire website (applying a filter to download only those files written in HTML/XML) and comparing every pair of files. It uses a bilingual lexicon for preliminary detecting candidate pairs of documents. Then, a filter based on several features of the documents downloaded is applied for producing the collection of aligned documents. Finally, the documents are aligned at the level of segments.
+Bitextor is a free/open-source tool for automatically harvesting bitexts from the Internet. This wiki is written for latest released version (**Bitextor 6.X**). It is a highly modular tool, consisting of a collection of scripts, that works by downloading an entire website (applying a filter to download only those files written in HTML/XML) and comparing every pair of files. It uses a bilingual lexicon for preliminary detecting candidate pairs of documents. Then, a filter based on several features of the documents downloaded is applied for producing the collection of aligned documents. Finally, the documents are aligned at the level of segments.
 
 The objective of this application is to provide a simple way to obtain bilingual corpora in a semi-supervised way to train machine translation systems or to obtain translation memories to support computer-aided translation.
 
