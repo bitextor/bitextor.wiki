@@ -2,8 +2,9 @@
 Bitextor could be used for any language pair as long as all the necessary resources are provided. These resources are the following:
 * Word tokenizer: we mainly use [Moses](https://github.com/moses-smt/mosesdecoder/blob/master/scripts/tokenizer/tokenizer.perl) tokenizer
 * Sentence splitter: there are several available options, such as [Moses](https://github.com/moses-smt/mosesdecoder/blob/master/scripts/ems/support/split-sentences.perl) or [NLTK](https://www.nltk.org/_modules/nltk/tokenize.html#sent_tokenize)
+* Lemmatizer/stemmer (optional): for example, Apertium's morphological analyser [lttoolbox](http://wiki.apertium.org/wiki/Lttoolbox)
 
-In any case, both these scripts must read from standard input and write to standard output.
+In any case, these scripts must read from standard input and write to standard output.
 
 Depending on the document alignment approach one of the following is necesarry: 
 * For MT-based document alignment, MT system command that reads source language text from standard input and writes translated text to standard output
@@ -24,6 +25,8 @@ LANG2Tokenizer: ~/bitextor/preprocess/moses/tokenizer/tokenizer.perl -q -b -a -l
 LANG1SentenceSplitter: ~/bitextor/preprocess/moses/ems/support/split-sentences.perl -q -b -l en
 LANG2SentenceSplitter: ~/bitextor/preprocess/moses/ems/support/split-sentences.perl -q -b -l ru
 ```
+
+Furthermore, it might be interesting to include a morphological analyser (NOTE: currently only supported in the `morphanalyser` branch). In this guide, we will use Apertium's tool for morphological analysis `lttoolbox`.  
 
 ### Building dictionary
 
