@@ -55,7 +55,7 @@ $ echo "cats @" | apertium-destxt | lt-proc eng.bin | apertium-retxt
 
 You can read more about `lttoolbox` usage [here](http://wiki.apertium.org/wiki/Using_an_lttoolbox_dictionary).
 
-Finally, the morphological analyser script that Bitextor expects should not output the formatting that `lttoolbox` uses. Instead, the script you use should directly output the lemmatized form. You can acheive this by using the following command:
+Finally, the morphological analyser script that Bitextor expects should not output the formatting that `lttoolbox` uses. Instead, the script you use should directly output the lemmatized form. You can achieve this by using the following command:
 
 ```bash
 apertium-destxt | lt-proc eng.bin | apertium-retxt | sed 's:\^[^/]\+/\*\?::g' | sed 's:\([⁰¹²³⁴⁵⁶⁷⁸⁹]\)*\(<[^\$]\+\)*\$::g'
