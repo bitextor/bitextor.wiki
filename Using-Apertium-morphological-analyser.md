@@ -64,7 +64,7 @@ apertium-destxt | lt-proc eng.bin | apertium-retxt | sed 's:\^[^/]\+/\*\?::g' | 
 ## Dictionary
 
 If you plan to use dictionary-based approach for document alignment and/or hunalign for segment alignment, keep in mind that the dictionary that you use should contain morphemes for the language(s) that will be lemmatized.
-Note that resources that you can find in our [data repository](https://github.com/bitextor/bitextor-data/releases/tag/bitextor-v1.0) do not contain lemmatized version of words.
+Note that the resources from our [data repository](https://github.com/bitextor/bitextor-data/releases/tag/bitextor-v1.0) do not contain lemmatized version of words.
 
 An easy way to get a lemmatized version of a regular dictionary is to apply your lemmatizer/stemmer to the corresponding column of the dictionary. For example, if you have an English-Finnish dictionary `en-fi.dic` and you want to obtain a new dictionary with the lemmatized version of the finnish side you could do it like this:
 
@@ -80,4 +80,4 @@ paste <(cat en-fi.dic | cut -f 1 | en-lemmatizer.sh) <(cat en-fi.dic | cut -f 2 
 
 ## Configuration file
 
-Finally, to include a lemmatizer in configuration file, variables `LANG1MorphologicalAnalyser` and/or `LANG2MorphologicalAnalyser` should be used.
+Finally, to include a lemmatizer in the Bitextor configuration file, variables `LANG1MorphologicalAnalyser` and/or `LANG2MorphologicalAnalyser` should be used.
