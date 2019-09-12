@@ -1,7 +1,5 @@
 # Morphological analyser
 
-**NOTE**: The contents of this article refer to Bitextor version that is currently implemented in `morphanalyser` branch.
-
 Bitextor allows specifying a lemmatizer/stemmer script to use for text tokenization, along with word tokeniser and sentence splitter. It should be a script that reads text from standard input and writes to standard output. This page will showcase the use of [Apertium's morphological analyser](http://wiki.apertium.org/wiki/Lttoolbox) for this purpose.
 
 ## Installation
