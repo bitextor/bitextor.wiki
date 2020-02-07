@@ -13,7 +13,7 @@ Depending on the document alignment approach one of the following is necessary:
 * For MT-based document alignment, MT system command that reads source language text from standard input and writes translated text to standard output
 * For dictionary-based document alignment (as well as hunalign sentence alignment), bilingual lexica (dictionary). It is possible to provide one, or generate a dictionary using a parallel corpus. Some dictionaries (mainly for European language pairs) can be found [here](https://github.com/bitextor/bitextor-data/releases/tag/bitextor-v1.0).
 
-Optionally, you can provide a Bicleaner model, or a parallel corpus to train one. A number of pre-trained models can be found [here](https://github.com/bitextor/bitextor-data/releases/tag/bicleaner-v1.1).
+Optionally, you can provide a Bicleaner model, or a parallel corpus to train one. A number of pre-trained models can be found [here](https://github.com/bitextor/bicleaner-data/releases/latest).
 
 ## English-Russian example
 
@@ -24,10 +24,8 @@ This guide will focus on using Bitextor for English-Russian language pair, using
 In this example, we will use Moses for tokenization and sentence splitting, since it has support for both Russian and English. The tokenizer is included in the Bitextor repository, so it can be used like this in the config file:
 
 ```yaml
-LANG1Tokenizer: ~/bitextor/preprocess/moses/tokenizer/tokenizer.perl -q -b -a -l en
-LANG2Tokenizer: ~/bitextor/preprocess/moses/tokenizer/tokenizer.perl -q -b -a -l ru
-LANG1SentenceSplitter: ~/bitextor/preprocess/moses/ems/support/split-sentences.perl -q -b -l en
-LANG2SentenceSplitter: ~/bitextor/preprocess/moses/ems/support/split-sentences.perl -q -b -l ru
+wordTokenizers: { 'en' : "~/bitextor/preprocess/moses/tokenizer/tokenizer.perl -q -b -a -l en", 'ru' : "~/bitextor/preprocess/moses/tokenizer/tokenizer.perl -q -b -a -l ru" }
+sentenceSplitters: { 'en' : "~/bitextor/preprocess/moses/ems/support/split-sentences.perl -q -b -l en", 'ru' : "~/bitextor/preprocess/moses/ems/support/split-sentences.perl -q -b -l ru" }
 ```
 
 Furthermore, if you want to include a morphological analyser as well you can check out [this guide](https://github.com/bitextor/bitextor/wiki/Using-Apertium-morphological-analyser).
