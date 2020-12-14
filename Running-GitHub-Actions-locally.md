@@ -65,8 +65,8 @@ act -h && echo "Ok" || echo "Something failed"
 ### Executing act
 Once we have installed `act`, we can already execute our Github Actions scripts locally. We will need to go to our Github repository folder or provide the workflows directory path:
 ```
-sudo act --workflows ~/bitextor/.github # It will run all the workflows
-sudo act --workflows ~/bitextor/.github/build.yaml # It will only run the workflow "build.yaml"
+sudo act --workflows ~/bitextor/.github -C /path/to/my/repository # It will run all the workflows
+sudo act --workflows ~/bitextor/.github/build.yaml # It will only run the workflow "build.yaml" using "." as working directory
 ```
 
 If we want to get some information about our workflows we can get the list of our defined jobs or even get the dependency graph, which will let us know the order of execution:
