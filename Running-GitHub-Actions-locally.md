@@ -3,7 +3,7 @@
 
 If we want to write our own GitHub Action scripts, we will need to create the directory `.github` in our repository (root directory). Once this directory has been created, we will need to create the directory `workflows` which will be inside `.github`, and there is where will reside our GitHub Action scripts. A basic script would be (scripts are YAML files):
 
-```
+```yaml
 name: run-tests
 on: [push]
 jobs:
@@ -28,7 +28,7 @@ We are going to use `act` in order to be able to execute our Github Action scrip
 
 ### Installing act
 We will need to first install `docker`, which we can achieve with the following `apt` command:
-```
+```bash
 sudo apt-get update
 sudo apt-get install \
     apt-transport-https \
@@ -46,37 +46,37 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
 
 Once `docker` is installed, we can test it is fine running the following commands:
-```
+```bash
 sudo docker run hello-world
 sudo docker run -it ubuntu bash
 exit # If last command returned a bash
 ```
 
 Now, if docker have been correctly installed, we can install `act`:
-```
+```bash
 curl https://raw.githubusercontent.com/nektos/act/master/install.sh | sudo bash
 ```
 
 Check if `act` have been correctly installed:
-```
+```bash
 act -h && echo "Ok" || echo "Something failed"
 ```
 
 ### Executing act
 Once we have installed `act`, we can already execute our Github Actions scripts locally. We will need to go to our Github repository folder or provide the workflows directory path:
-```
+```bash
 sudo act --workflows ~/bitextor/.github/workflows -C /path/to/my/repository # It will run all the workflows
 sudo act --workflows ~/bitextor/.github/workflows/build.yaml # It will only run the workflow "build.yaml" using "." as working directory
 ```
 
 If we want to get some information about our workflows we can get the list of our defined jobs or even get the dependency graph, which will let us know the order of execution:
-```
+```bash
 sudo act --workflows ~/bitextor/.github/workflows -l # It will show all the defined jobs of all workflows
 sudo act --workflows ~/bitextor/.github/workflows -g # It will show the DAG of all the defined jobs
 ```
 
 These are the basic rules, but there are others which you can see with the help command:
-```
+```bash
 act -h
 ```
 
