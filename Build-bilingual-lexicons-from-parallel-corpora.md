@@ -1,3 +1,5 @@
+# Building a bilingual lexicon from parallel corpora
+
 To create a parallel corpus, it is necessary to have a bilingual dictionary containing translations of words. These dictionaries are formatted as follows:
 
 ~~~~~~plain

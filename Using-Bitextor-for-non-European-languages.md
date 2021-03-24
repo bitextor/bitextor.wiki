@@ -1,3 +1,5 @@
+# Bitextor with non-European languages
+
 ## Necessary resources
 
 Bitextor could be used for any language pair as long as all the necessary resources are provided. These resources are the following:
