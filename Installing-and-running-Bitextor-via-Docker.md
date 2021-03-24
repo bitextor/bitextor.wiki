@@ -26,7 +26,7 @@ docker run bitextor/bitextor
 ```
 
 The command above will launch `bitextor.sh` and show the help message.
-Any arguments that are provided this command will be passed to `bitextor.sh`.
+Any arguments that are provided to this command will be passed to `bitextor.sh`.
 
 To run Bitextor you need to provide some resources to it, such as the config file, translation system, dictionaries, bicleaner model, etc.
 The Docker container must be able to read these files.
