@@ -41,15 +41,13 @@ docker run -v /home/user/bitextor-files:/home/docker/data bitextor/bitextor
 # multiple volumes are also allowed:
 docker run -v /home/user/bitextor_input:/home/docker/bitextor_input -v /home/user/bitextor_output:/home/docker/bitextor_output bitextor/bitextor
 ```
-
-<!-- 
-Be aware that if the target folder exists in the container, its contents will be deleted.
-The contents of the `/home/docker` folder in the image are the following:
+In the image Bitextor folder and other relevant dependencies are located at `/home/docker`.
+All of the dependencies and compilations are fulfilled.
 
 ```bash
 $ ls /home/docker
 bitextor  go  heritrix-3.4.0-SNAPSHOT  protobuf-3.10.1
-``` -->
+```
 
 It is important to note that the paths to the input files and scripts that are specified in the configuration file should refer to the folders that will be mounted inside the Docker container.
 The path of the config file passed to Bitextor via command line should also be relative to the container.
