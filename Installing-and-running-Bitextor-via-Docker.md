@@ -15,6 +15,7 @@ Docker image of bitextor is available [here](https://hub.docker.com/repository/d
 ```bash
 docker pull bitextor/bitextor:8.0.0 # Bitextor 8.0.0 release
 docker pull bitextor/bitextor # latest
+docker pull bitextor/bitextor:edge # nightlies from Github master branch
 ```
 
 ## Usage
