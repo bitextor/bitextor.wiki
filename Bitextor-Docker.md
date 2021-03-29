@@ -1,4 +1,4 @@
-# Bitextor Docker
+# Installing and running Bitextor via Docker
 
 ## Docker installation
 
