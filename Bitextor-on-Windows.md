@@ -1,4 +1,4 @@
-# Bitextor in Windows
+# Installation of Bitextor in Windows Subsystem for Linux
 
 You can install Bitextor on Windows Subsystem for Linux (WSL): <https://docs.microsoft.com/en-us/windows/wsl/install-win10>
 
