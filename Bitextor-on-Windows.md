@@ -4,4 +4,4 @@ You can install Bitextor on Windows Subsystem for Linux (WSL): <https://docs.mic
 
 Follow the Bitextor manual installation instructions to install it in the Bash terminal of WSL: <https://github.com/bitextor/bitextor/#manual-installation>
 
-There is incompatibility (in August 2019) with `nice` and `ionice` in WSL, so, before running Bitextor, delete all these two 'words' from `snakemake/Snakefile`.
+Correct installation and behaviour checked out on WSL Ubuntu 20.04.2 LTS with kernel 5.8.0-55-generic.
