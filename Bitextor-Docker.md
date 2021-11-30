@@ -13,7 +13,7 @@ sudo snap install docker
 Docker image of bitextor is available [here](https://hub.docker.com/repository/docker/bitextor/bitextor). Both release and nightly versions are available:
 
 ```bash
-docker pull bitextor/bitextor:8.0.0 # Bitextor 8.0.0 release
+docker pull bitextor/bitextor:8.1 # Bitextor 8.1 release
 docker pull bitextor/bitextor # latest
 docker pull bitextor/bitextor:edge # nightlies from Github master branch
 ```
