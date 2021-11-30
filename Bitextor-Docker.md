@@ -5,7 +5,7 @@
 To install Docker refer to [Docker documentation](https://docs.docker.com/engine/install/) (recommended), or install via [snap](https://snapcraft.io/docker):
 
 ```bash
-snap install docker --classic
+sudo snap install docker
 ```
 
 ## Bitextor docker image
