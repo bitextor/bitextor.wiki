@@ -58,7 +58,7 @@ $ ls ~/bitextor-data
 bitextor_config.yaml  en-es
 
 $ # config file argument relative to the container
-$ docker run -v ~/bitextor-data:/home/docker/data bitextor/bitextor -s /home/docker/corpus/bitextor_config.yaml
+$ docker run -v ~/bitextor-data:/home/docker/corpus bitextor/bitextor -s /home/docker/corpus/bitextor_config.yaml
 ```
 
 ```yaml
